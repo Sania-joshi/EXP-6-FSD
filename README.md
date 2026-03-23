@@ -103,6 +103,7 @@ After logout, using the same token on `/protected` returns `401 Unauthorized`.
 - Postman collection: `postman/jwt-auth-project.postman_collection.json`
 - Screenshot guide: `screenshots/README.md`
 - Verified live outputs: `screenshots/live-api-outputs.md`
+- Captured screenshot images: `screenshots/*.png`
 
 ## Test Command
 

@@ -2,6 +2,8 @@
 
 Store your 3 required screenshots in this folder.
 
+The folder now also includes the captured `.png` screenshots used during verification on 23 March 2026.
+
 ## Screenshot 1 — Login success (token received)
 
 - Request: `POST http://localhost:8081/login`
